@@ -2,7 +2,14 @@ You must have installed Docker & VSCode. Then jsut got to debug tab in VSCode an
 
 You also need to paste your tokens inside the `.env` before running. Check the `.env.TEMPLATE` file as example.
 
-Once you have it running locally, just make a POST request to the root `/` with a _body_ like the next one:
+Once you have it running locally, just make a POST request to the root `/` with a valid slack event.
+
+Currently the bot is subscribed to the next events:
+* [app_mention event](https://api.slack.com/events/app_mention)
+* [member_joined_channel event](https://api.slack.com/events/member_joined_channel) 
+
+
+Here's a simplified example of an `app_mention` event that should work:
 
 ```javascript
 {
@@ -17,10 +24,9 @@ Once you have it running locally, just make a POST request to the root `/` with 
 
                 // User id from Slack
 		"user": "U8THDCVJ7",
-    	"text": "¿a quién puedo retar?"
+
+                // Text of the message in case the event is a message
+    	        "text": "¿a quién puedo retar?"
 	}
 }
-```
-## Notes
-`event_id`- must be different every time
-
+``` 
