@@ -5,8 +5,8 @@ You also need to paste your tokens inside the `.env` before running. Check the `
 Once you have it running locally, just make a POST request to the root `/` with a valid slack event.
 
 Currently the bot is subscribed to the next events:
-* [app_mention event](https://api.slack.com/events/app_mention)
-* [member_joined_channel event](https://api.slack.com/events/member_joined_channel) 
+* [`app_mention` event](https://api.slack.com/events/app_mention)
+* [`member_joined_channel` event](https://api.slack.com/events/member_joined_channel) 
 
 
 Here's a simplified example of an `app_mention` event that should work:
