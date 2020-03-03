@@ -4,7 +4,7 @@ You also need to paste your tokens inside the `.env` before running. Check the `
 
 Once you have it running locally, just make a POST request to the root `/` with a _body_ like the next one:
 
-```json
+```javascript
 {
 	"type": "prueba",
 	"event_id": "Prueba6",// must be different every time
